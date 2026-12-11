@@ -96,8 +96,3 @@ export/                  Prebuilt Web build
 - Item sprites (`art/assestPack/platformer items - free assets`): by **Dani Maccari**. Free to use with attribution, but not to be repackaged or redistributed. See the README in that folder.
 - Retro Impact Effect Pack and background art in `art/assestPack`.
 - Font: Xolonium (see `fonts/LICENSE.txt`).
-- Sound effects and music in `art/sound Efx` come from various free sources. The filenames hint at the origin (Freesound and similar sites), so check each source's license before redistributing.
-
-## License
-
-No license has been chosen for this project yet. Add a `LICENSE` file if you plan to share it publicly, and double-check that the licenses of the bundled third-party assets above allow redistribution.
