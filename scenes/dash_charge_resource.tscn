@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://blqmn4e16oikh"]
+
+[ext_resource type="PackedScene" uid="uid://dsgvrnuppw507" path="res://scenes/resource_node.tscn" id="1_plt3u"]
+[ext_resource type="Script" uid="uid://dgkqwfeonj7gr" path="res://scripts/dash_charge_resource.gd" id="2_ep1bm"]
+[ext_resource type="Texture2D" uid="uid://cneiuhnlgsp00" path="res://art/assestPack/platformer items - free assets/animated_items.png" id="3_ep1bm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nhbcw"]
+atlas = ExtResource("3_ep1bm")
+region = Rect2(0, 256, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_58rt8"]
+atlas = ExtResource("3_ep1bm")
+region = Rect2(32, 256, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w71sk"]
+atlas = ExtResource("3_ep1bm")
+region = Rect2(64, 256, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h2i7d"]
+atlas = ExtResource("3_ep1bm")
+region = Rect2(96, 256, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mfet8"]
+atlas = ExtResource("3_ep1bm")
+region = Rect2(128, 256, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1vx8l"]
+atlas = ExtResource("3_ep1bm")
+region = Rect2(160, 256, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ikhnh"]
+atlas = ExtResource("3_ep1bm")
+region = Rect2(192, 256, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hpi2s"]
+atlas = ExtResource("3_ep1bm")
+region = Rect2(224, 256, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_n7are"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nhbcw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_58rt8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w71sk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h2i7d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mfet8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1vx8l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ikhnh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hpi2s")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="dash pickup" unique_id=1815341676 instance=ExtResource("1_plt3u")]
+script = ExtResource("2_ep1bm")
+gainedScore = 1
+
+[node name="AnimatedSprite2D" parent="." index="2" unique_id=1251459186]
+texture_filter = 1
+scale = Vector2(6.5, 6.5)
+sprite_frames = SubResource("SpriteFrames_n7are")
+frame_progress = 0.9168591

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dxh84y8u2sh6t"]
+
+[ext_resource type="PackedScene" uid="uid://10eq5c32p1mm" path="res://scenes/frogBoss/projectile.tscn" id="1_1c4tc"]
+[ext_resource type="Script" uid="uid://f277l3alirmj" path="res://scripts/frog boss/bubble.gd" id="2_3x6ne"]
+[ext_resource type="Texture2D" uid="uid://drgoo15oqsbh5" path="res://art/myArt/BubbleSlash-0004.png" id="2_abww2"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3x6ne"]
+radius = 6.0
+height = 20.0
+
+[node name="Projectile" unique_id=2088317605 instance=ExtResource("1_1c4tc")]
+script = ExtResource("2_3x6ne")
+
+[node name="Sprite2D" parent="." index="0" unique_id=792353844]
+texture_filter = 1
+texture = ExtResource("2_abww2")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=759087843]
+shape = SubResource("CapsuleShape2D_3x6ne")
+debug_color = Color(0.8085708, 0.08958424, 0, 0.41960785)

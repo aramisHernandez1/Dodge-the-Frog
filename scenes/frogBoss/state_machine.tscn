@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cheoh2xsec6x5"]
+
+[ext_resource type="Script" uid="uid://kkemf11000qi" path="res://scripts/frog boss/state_machine.gd" id="1_nj0rb"]
+
+[node name="stateMachine" type="Node" unique_id=1398840046]
+script = ExtResource("1_nj0rb")

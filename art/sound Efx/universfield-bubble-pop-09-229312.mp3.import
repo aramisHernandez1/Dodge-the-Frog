@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cmy4iaxu33jln"
+path="res://.godot/imported/universfield-bubble-pop-09-229312.mp3-74c45aaa9395595b5e47235122b4e6dd.mp3str"
+
+[deps]
+
+source_file="res://art/sound Efx/universfield-bubble-pop-09-229312.mp3"
+dest_files=["res://.godot/imported/universfield-bubble-pop-09-229312.mp3-74c45aaa9395595b5e47235122b4e6dd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

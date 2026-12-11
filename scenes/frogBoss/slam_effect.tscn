@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://imf3xi4bw46n"]
+
+[ext_resource type="Texture2D" uid="uid://b6xmvigvrlxr" path="res://art/assestPack/Retro Impact Effect Pack 3 F.png" id="1_0ek8x"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xh5ju"]
+atlas = ExtResource("1_0ek8x")
+region = Rect2(0, 416, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wp7or"]
+atlas = ExtResource("1_0ek8x")
+region = Rect2(32, 416, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ujgn6"]
+atlas = ExtResource("1_0ek8x")
+region = Rect2(64, 416, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_47my4"]
+atlas = ExtResource("1_0ek8x")
+region = Rect2(96, 416, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sfy7n"]
+atlas = ExtResource("1_0ek8x")
+region = Rect2(128, 416, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ypvh7"]
+atlas = ExtResource("1_0ek8x")
+region = Rect2(160, 416, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8vskd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xh5ju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wp7or")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ujgn6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_47my4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sfy7n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ypvh7")
+}],
+"loop": false,
+"name": &"slam",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vkk5p"]
+radius = 12.111055
+
+[node name="slamEffect" type="Area2D" unique_id=978225869]
+scale = Vector2(6, 6)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=27387869]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_8vskd")
+animation = &"slam"
+frame = 5
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1944426610]
+shape = SubResource("CircleShape2D_vkk5p")
+debug_color = Color(0.9952459, 0, 0.21641555, 0.41960785)

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://7bpq8qi665m5"
+path="res://.godot/imported/voicebosch-sword-deflection-the-ballad-of-the-blades-255962.mp3-7c39b12d5e03dbb1e454615f5d8466f8.mp3str"
+
+[deps]
+
+source_file="res://art/sound Efx/voicebosch-sword-deflection-the-ballad-of-the-blades-255962.mp3"
+dest_files=["res://.godot/imported/voicebosch-sword-deflection-the-ballad-of-the-blades-255962.mp3-7c39b12d5e03dbb1e454615f5d8466f8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

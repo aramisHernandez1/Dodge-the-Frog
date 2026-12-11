@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://blx4ft0sanwhr"
+path="res://.godot/imported/u_xjrmmgxfru-hit-flesh-02-266309.mp3-1c38636a3fd8f1fe416768037fcaa978.mp3str"
+
+[deps]
+
+source_file="res://art/sound Efx/u_xjrmmgxfru-hit-flesh-02-266309.mp3"
+dest_files=["res://.godot/imported/u_xjrmmgxfru-hit-flesh-02-266309.mp3-1c38636a3fd8f1fe416768037fcaa978.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

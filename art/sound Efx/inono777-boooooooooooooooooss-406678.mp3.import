@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://blo1nyi8s03nn"
+path="res://.godot/imported/inono777-boooooooooooooooooss-406678.mp3-4f23057c16e78330bc34e9d85c6bffc6.mp3str"
+
+[deps]
+
+source_file="res://art/sound Efx/inono777-boooooooooooooooooss-406678.mp3"
+dest_files=["res://.godot/imported/inono777-boooooooooooooooooss-406678.mp3-4f23057c16e78330bc34e9d85c6bffc6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

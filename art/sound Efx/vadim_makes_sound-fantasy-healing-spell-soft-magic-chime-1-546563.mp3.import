@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://shu3q3unolhb"
+path="res://.godot/imported/vadim_makes_sound-fantasy-healing-spell-soft-magic-chime-1-546563.mp3-744c08f855addcbc754f92853c82920a.mp3str"
+
+[deps]
+
+source_file="res://art/sound Efx/vadim_makes_sound-fantasy-healing-spell-soft-magic-chime-1-546563.mp3"
+dest_files=["res://.godot/imported/vadim_makes_sound-fantasy-healing-spell-soft-magic-chime-1-546563.mp3-744c08f855addcbc754f92853c82920a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

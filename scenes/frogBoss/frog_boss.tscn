@@ -1,0 +1,300 @@
+[gd_scene format=3 uid="uid://wryy8e56t5ye"]
+
+[ext_resource type="PackedScene" uid="uid://cflbdcwxppkxj" path="res://scenes/health.tscn" id="1_i3b8g"]
+[ext_resource type="Script" uid="uid://b5pjdsaphrvw1" path="res://scripts/frog boss/frog_boss.gd" id="1_vb72d"]
+[ext_resource type="Texture2D" uid="uid://dab88av6b165m" path="res://art/myArt/FrogDash-0001.png" id="2_3hth0"]
+[ext_resource type="Texture2D" uid="uid://duquhshtdmgfp" path="res://art/myArt/FrogDash-0002.png" id="3_5puec"]
+[ext_resource type="Texture2D" uid="uid://daeswbfbl1ukt" path="res://art/myArt/FrogDash-0003.png" id="4_vb72d"]
+[ext_resource type="Texture2D" uid="uid://cce5dt58t2npv" path="res://art/myArt/FrogDash-0004.png" id="5_qx188"]
+[ext_resource type="Texture2D" uid="uid://b6bqwe02mm1fy" path="res://art/myArt/FrogIdle-0001.png" id="6_fdey5"]
+[ext_resource type="Texture2D" uid="uid://cutabmmo1vg2l" path="res://art/myArt/FrogIdle-0002.png" id="7_uayfi"]
+[ext_resource type="Texture2D" uid="uid://cdrkstki2lfbq" path="res://art/myArt/FrogIdle-0003.png" id="8_jd2jb"]
+[ext_resource type="Texture2D" uid="uid://dbi3ntxupfwt5" path="res://art/myArt/FrogIdle-0004.png" id="9_8h4n7"]
+[ext_resource type="PackedScene" uid="uid://cheoh2xsec6x5" path="res://scenes/frogBoss/state_machine.tscn" id="10_lm77m"]
+[ext_resource type="Script" uid="uid://cvx6tsrs5otuf" path="res://scripts/frog boss/slam_state.gd" id="11_pkjbs"]
+[ext_resource type="Script" uid="uid://c5w6gy5el1lku" path="res://scripts/frog boss/phase_manager.gd" id="12_fc1qc"]
+[ext_resource type="Script" uid="uid://od7k6jbyg4sf" path="res://scripts/frog boss/idle_state.gd" id="13_qx188"]
+[ext_resource type="Script" uid="uid://beuckmxy7fj31" path="res://scripts/frog boss/slow_bubble_state.gd" id="14_fdey5"]
+[ext_resource type="Script" uid="uid://ce5x71htok0hd" path="res://scripts/frog boss/dash_state.gd" id="14_uayfi"]
+[ext_resource type="Script" uid="uid://bqulbqe75saoj" path="res://scripts/frog boss/recovery_state.gd" id="15_8h4n7"]
+[ext_resource type="PackedScene" uid="uid://ehhftqbb244h" path="res://scenes/frogBoss/bubble.tscn" id="16_8h4n7"]
+[ext_resource type="Script" uid="uid://ctqct5wm7sku1" path="res://scripts/frog boss/fast_bubble_state.gd" id="16_jd2jb"]
+[ext_resource type="PackedScene" uid="uid://imf3xi4bw46n" path="res://scenes/frogBoss/slam_effect.tscn" id="16_rtogb"]
+[ext_resource type="Script" uid="uid://bfokd2hme7tec" path="res://scripts/frog boss/heal_state.gd" id="17_8h4n7"]
+[ext_resource type="AudioStream" uid="uid://dw7vwef08uvxx" path="res://art/sound Efx/freesound_gamestudio-rpg-sword-attack-combo-12-388934.mp3" id="19_q8aiq"]
+[ext_resource type="Script" uid="uid://n3ei0cba4ixt" path="res://scripts/frog boss/stagger_state.gd" id="20_lm77m"]
+[ext_resource type="PackedScene" uid="uid://dxh84y8u2sh6t" path="res://scenes/frogBoss/fastBubble.tscn" id="21_kfi58"]
+[ext_resource type="AudioStream" uid="uid://df8c5kr1whprr" path="res://art/sound Efx/dragon-studio-dragon-growl-7-364612.mp3" id="24_eejcl"]
+[ext_resource type="AudioStream" uid="uid://cmy4iaxu33jln" path="res://art/sound Efx/universfield-bubble-pop-09-229312.mp3" id="24_kfi58"]
+[ext_resource type="AudioStream" uid="uid://8bn12agtp5t3" path="res://art/sound Efx/dragon-studio-hard-heavy-impact-515256.mp3" id="26_rtogb"]
+[ext_resource type="AudioStream" uid="uid://dq44jcagyj8ss" path="res://art/sound Efx/freesound_community-frog-85649.mp3" id="27_5nb35"]
+[ext_resource type="AudioStream" uid="uid://8qlhnygde6en" path="res://art/sound Efx/freesound_community-heal-up-39285.mp3" id="27_7y6va"]
+[ext_resource type="AudioStream" uid="uid://bi422qynioxfy" path="res://art/sound Efx/freesound_community-elk-dragon-roar-95000.mp3" id="28_a6k3q"]
+[ext_resource type="AudioStream" uid="uid://wvc6p1tmswx5" path="res://art/sound Efx/yodguard-healing-magic-6-378666.mp3" id="28_cutju"]
+[ext_resource type="AudioStream" uid="uid://shu3q3unolhb" path="res://art/sound Efx/vadim_makes_sound-fantasy-healing-spell-soft-magic-chime-1-546563.mp3" id="29_rav7n"]
+[ext_resource type="AudioStream" uid="uid://blx4ft0sanwhr" path="res://art/sound Efx/u_xjrmmgxfru-hit-flesh-02-266309.mp3" id="32_r7kv8"]
+[ext_resource type="AudioStream" uid="uid://d0ed2mmfx10ts" path="res://art/sound Efx/terraria_roar.mp3" id="33_n5sl4"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bjpwn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_3hth0")
+}],
+"loop": true,
+"name": &"bubble_shoot",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_3hth0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5puec")
+}],
+"loop": false,
+"name": &"bubble_windup",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_vb72d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_qx188")
+}],
+"loop": false,
+"name": &"dash",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_3hth0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5puec")
+}],
+"loop": false,
+"name": &"dash_windup",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_8h4n7")
+}],
+"loop": true,
+"name": &"death",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_5puec")
+}],
+"loop": true,
+"name": &"heal_channel",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_3hth0")
+}],
+"loop": true,
+"name": &"heal_interrupted",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.5,
+"texture": ExtResource("6_fdey5")
+}, {
+"duration": 0.5,
+"texture": ExtResource("7_uayfi")
+}, {
+"duration": 0.5,
+"texture": ExtResource("8_jd2jb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_8h4n7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_fdey5")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_3hth0")
+}],
+"loop": true,
+"name": &"recover",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_vb72d")
+}, {
+"duration": 1.7,
+"texture": ExtResource("5_qx188")
+}, {
+"duration": 0.8,
+"texture": ExtResource("2_3hth0")
+}],
+"loop": false,
+"name": &"slam_active",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_3hth0")
+}],
+"loop": false,
+"name": &"slam_recover",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_3hth0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5puec")
+}],
+"loop": false,
+"name": &"slam_windup",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_akk4s"]
+size = Vector2(99, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uayfi"]
+size = Vector2(136, 110)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jd2jb"]
+size = Vector2(108, 91)
+
+[node name="frogBoss" type="Area2D" unique_id=1641166531]
+script = ExtResource("1_vb72d")
+metadata/_edit_group_ = true
+
+[node name="health" parent="." unique_id=173482179 instance=ExtResource("1_i3b8g")]
+maxHealth = 6
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=560126403]
+z_index = 1
+texture_filter = 1
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_bjpwn")
+animation = &"heal_interrupted"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=779388961]
+position = Vector2(1.5, 9)
+shape = SubResource("RectangleShape2D_akk4s")
+
+[node name="projectileSpawnPoint" type="Marker2D" parent="." unique_id=411287518]
+
+[node name="slamHitbox" type="Area2D" parent="." unique_id=415511113]
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="slamHitbox" unique_id=982398985]
+position = Vector2(1, 4)
+shape = SubResource("RectangleShape2D_uayfi")
+debug_color = Color(0.9372549, 0, 0, 0.41960785)
+
+[node name="interruptHurtbox" type="Area2D" parent="." unique_id=879444833]
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="interruptHurtbox" unique_id=1148967901]
+position = Vector2(3, 9.5)
+shape = SubResource("RectangleShape2D_jd2jb")
+debug_color = Color(3.3691526e-06, 0.6466266, 0.23994485, 0.41960785)
+
+[node name="attackStateMachine" parent="." unique_id=1398840046 node_paths=PackedStringArray("initial_state") instance=ExtResource("10_lm77m")]
+initial_state = NodePath("idleState")
+
+[node name="slamState" type="Node" parent="attackStateMachine" unique_id=1404759797]
+script = ExtResource("11_pkjbs")
+slamEffectScene = ExtResource("16_rtogb")
+slamActiveTime = 1.0
+telegraphTime = 1.4
+groundOffset = Vector2(0, 10)
+hoverScale = 0.0
+
+[node name="WindupSound" type="AudioStreamPlayer2D" parent="attackStateMachine/slamState" unique_id=3181359]
+stream = ExtResource("24_eejcl")
+
+[node name="ImpactSound" type="AudioStreamPlayer2D" parent="attackStateMachine/slamState" unique_id=1057798215]
+stream = ExtResource("26_rtogb")
+
+[node name="idleState" type="Node" parent="attackStateMachine" unique_id=1610516089]
+script = ExtResource("13_qx188")
+
+[node name="IdleSound" type="AudioStreamPlayer2D" parent="attackStateMachine/idleState" unique_id=1397234217]
+stream = ExtResource("27_5nb35")
+
+[node name="dashState" type="Node" parent="attackStateMachine" unique_id=1624651622]
+script = ExtResource("14_uayfi")
+hoverScale = 0.0
+
+[node name="WindupSound" type="AudioStreamPlayer2D" parent="attackStateMachine/dashState" unique_id=1385484799]
+stream = ExtResource("24_eejcl")
+
+[node name="DashSound" type="AudioStreamPlayer2D" parent="attackStateMachine/dashState" unique_id=2116522307]
+stream = ExtResource("19_q8aiq")
+
+[node name="recoveryState" type="Node" parent="attackStateMachine" unique_id=705252834]
+script = ExtResource("15_8h4n7")
+
+[node name="RecoverSound" type="AudioStreamPlayer2D" parent="attackStateMachine/recoveryState" unique_id=1470273163]
+
+[node name="slowBubbleState" type="Node" parent="attackStateMachine" unique_id=622848854]
+script = ExtResource("14_fdey5")
+bubble = ExtResource("16_8h4n7")
+hoverScale = 0.4
+
+[node name="WindupSound" type="AudioStreamPlayer2D" parent="attackStateMachine/slowBubbleState" unique_id=480573871]
+stream = ExtResource("24_eejcl")
+
+[node name="ShootSound" type="AudioStreamPlayer2D" parent="attackStateMachine/slowBubbleState" unique_id=1421466313]
+stream = ExtResource("24_kfi58")
+
+[node name="fastBubbleState" type="Node" parent="attackStateMachine" unique_id=1042322204]
+script = ExtResource("16_jd2jb")
+bubble = ExtResource("21_kfi58")
+
+[node name="WindupSound" type="AudioStreamPlayer2D" parent="attackStateMachine/fastBubbleState" unique_id=597588012]
+stream = ExtResource("24_eejcl")
+
+[node name="ShootSound" type="AudioStreamPlayer2D" parent="attackStateMachine/fastBubbleState" unique_id=1004901149]
+stream = ExtResource("24_kfi58")
+
+[node name="healState" type="Node" parent="attackStateMachine" unique_id=1071046592]
+script = ExtResource("17_8h4n7")
+
+[node name="HealTickSound" type="AudioStreamPlayer2D" parent="attackStateMachine/healState" unique_id=73571689]
+stream = ExtResource("27_7y6va")
+
+[node name="FinishSound" type="AudioStreamPlayer2D" parent="attackStateMachine/healState" unique_id=675619156]
+stream = ExtResource("28_cutju")
+
+[node name="ChannelSound" type="AudioStreamPlayer2D" parent="attackStateMachine/healState" unique_id=989766745]
+stream = ExtResource("29_rav7n")
+
+[node name="staggerState" type="Node" parent="attackStateMachine" unique_id=2008905219]
+script = ExtResource("20_lm77m")
+
+[node name="StaggerSound" type="AudioStreamPlayer2D" parent="attackStateMachine/staggerState" unique_id=1877759757]
+
+[node name="phaseManager" type="Node" parent="." unique_id=434989602]
+script = ExtResource("12_fc1qc")
+
+[node name="HitSound" type="AudioStreamPlayer2D" parent="." unique_id=339416470]
+stream = ExtResource("32_r7kv8")
+
+[node name="PhaseChangeSound" type="AudioStreamPlayer2D" parent="." unique_id=486779683]
+stream = ExtResource("33_n5sl4")
+
+[node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=1908668606]
+stream = ExtResource("28_a6k3q")
+
+[connection signal="health_changed" from="health" to="phaseManager" method="_on_health_changed"]

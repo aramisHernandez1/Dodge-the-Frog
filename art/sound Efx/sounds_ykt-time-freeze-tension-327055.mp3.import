@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://boq86hsh54hvc"
+path="res://.godot/imported/sounds_ykt-time-freeze-tension-327055.mp3-95009659e6594e1699f3a2ae2002cc4e.mp3str"
+
+[deps]
+
+source_file="res://art/sound Efx/sounds_ykt-time-freeze-tension-327055.mp3"
+dest_files=["res://.godot/imported/sounds_ykt-time-freeze-tension-327055.mp3-95009659e6594e1699f3a2ae2002cc4e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

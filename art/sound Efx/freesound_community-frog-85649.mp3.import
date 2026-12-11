@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dq44jcagyj8ss"
+path="res://.godot/imported/freesound_community-frog-85649.mp3-5083c028414a91a79d2c7f1d1fa7367a.mp3str"
+
+[deps]
+
+source_file="res://art/sound Efx/freesound_community-frog-85649.mp3"
+dest_files=["res://.godot/imported/freesound_community-frog-85649.mp3-5083c028414a91a79d2c7f1d1fa7367a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

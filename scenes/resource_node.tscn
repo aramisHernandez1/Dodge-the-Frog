@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dsgvrnuppw507"]
+
+[ext_resource type="Script" uid="uid://h5n072gsr2lt" path="res://scripts/resource_node.gd" id="1_4f6g1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4f6g1"]
+radius = 90.55382
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8lfd6"]
+
+[node name="resource node" type="Area2D" unique_id=1815341676]
+scale = Vector2(0.2, 0.2)
+script = ExtResource("1_4f6g1")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1140117558]
+shape = SubResource("CircleShape2D_4f6g1")
+
+[node name="lifespan" type="Timer" parent="." unique_id=351048104]
+wait_time = 6.0
+autostart = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1251459186]
+sprite_frames = SubResource("SpriteFrames_8lfd6")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="timeout" from="lifespan" to="." method="_on_lifespan_timeout"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://colbfx3htoy5r"
+path="res://.godot/imported/lumora_studios-pixel-jump-319167.mp3-e0d4fba044ef511a8e089b372919af65.mp3str"
+
+[deps]
+
+source_file="res://art/sound Efx/lumora_studios-pixel-jump-319167.mp3"
+dest_files=["res://.godot/imported/lumora_studios-pixel-jump-319167.mp3-e0d4fba044ef511a8e089b372919af65.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://wvc6p1tmswx5"
+path="res://.godot/imported/yodguard-healing-magic-6-378666.mp3-0f7c8b0bfff426c1bb99172596bf8382.mp3str"
+
+[deps]
+
+source_file="res://art/sound Efx/yodguard-healing-magic-6-378666.mp3"
+dest_files=["res://.godot/imported/yodguard-healing-magic-6-378666.mp3-0f7c8b0bfff426c1bb99172596bf8382.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
